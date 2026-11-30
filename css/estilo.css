@@ -1655,23 +1655,23 @@ body.arrastando-elemento {
 
 /* Prioridade BAIXA com todas as tarefas concluídas */
 .linha-informacoes-cartao:has(.tarefas-concluidas) .cartao-prioridade.cartao-prioridade-baixa {
-    background-color: var(--cor-prioridade-baixa-concluida) !important;
-    border-color: var(--cor-prioridade-baixa-concluida) !important;
-    color: var(--cor-texto-prioridade-concluida) !important;
+    background-color: var(--cor-prioridade-baixa-concluida);
+    border-color: var(--cor-prioridade-baixa-concluida);
+    color: var(--cor-texto-prioridade-concluida);
 }
 
 /* Prioridade MÉDIA com todas as tarefas concluídas */
 .linha-informacoes-cartao:has(.tarefas-concluidas) .cartao-prioridade.cartao-prioridade-media {
-    background-color: var(--cor-prioridade-media-concluida) !important;
-    border-color: var(--cor-prioridade-media-concluida) !important;
-    color: var(--cor-texto-prioridade-concluida) !important;
+    background-color: var(--cor-prioridade-media-concluida);
+    border-color: var(--cor-prioridade-media-concluida);
+    color: var(--cor-texto-prioridade-concluida);
 }
 
 /* Prioridade ALTA com todas as tarefas concluídas */
 .linha-informacoes-cartao:has(.tarefas-concluidas) .cartao-prioridade.cartao-prioridade-alta {
-    background-color: var(--cor-prioridade-alta-concluida) !important;
-    border-color: var(--cor-prioridade-alta-concluida) !important;
-    color: var(--cor-texto-prioridade-concluida) !important;
+    background-color: var(--cor-prioridade-alta-concluida);
+    border-color: var(--cor-prioridade-alta-concluida);
+    color: var(--cor-texto-prioridade-concluida);
 }
 
 /* ==========================================================================
